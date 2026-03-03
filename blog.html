@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Insights | TechNova</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container flex-header">
+            <div class="logo">Tech<span>Nova</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html">Our Projects</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="team.html">Our Team</a></li>
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero blog-hero">
+        <div class="container">
+            <h1>Tech Insights</h1>
+            <p>Latest news, tutorials, and insights from our engineering team.</p>
+        </div>
+    </section>
+
+    <section class="container" style="padding-top: 40px;">
+        <div class="filter-container text-center">
+            <button class="filter-btn active">All Articles</button>
+            <button class="filter-btn">Engineering</button>
+            <button class="filter-btn">Company News</button>
+            <button class="filter-btn">Design</button>
+        </div>
+    </section>
+
+    <section class="container section" id="featured-post-container">
+        </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Latest Articles</h2>
+            <div id="blog-grid" class="grid">
+                </div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="container text-center">
+            <h2>Never miss an update.</h2>
+            <p style="margin-bottom: 20px;">Subscribe to our newsletter for the latest tech news.</p>
+            <a href="contact.html" class="btn">Subscribe Now</a>
+        </div>
+    </section>
+
+    <div id="chat-container">
+        <div id="chat-box" class="hidden">
+            <div class="chat-header">Support Bot</div>
+            <div id="chat-content"></div>
+            <input type="text" id="chat-input" placeholder="Ask me something...">
+        </div>
+        <button id="chat-btn">💬</button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

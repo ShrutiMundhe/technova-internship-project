@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | TechNova</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container flex-header">
+            <div class="logo">Tech<span>Nova</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html">Our Projects</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="team.html">Our Team</a></li>
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                   
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero contact-hero">
+        <div class="container">
+            <h1>Get In Touch</h1>
+            <p>We'd love to hear from you. Let's build something great together.</p>
+        </div>
+    </section>
+
+    <section class="container section">
+        <div class="contact-grid">
+            <div class="contact-form-container">
+                <h2>Send us a Message</h2>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="5" required placeholder="How can we help you?"></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+
+            <div class="contact-info-container">
+                <h2>Contact Information</h2>
+                <p><strong>Email:</strong> hello@technova.com</p>
+                <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+                <p><strong>Headquarters:</strong> 101 Innovation Drive, Tech City, TX 75001</p>
+                
+                <div class="mock-map">
+                    <p>🗺️ Map Location Placeholder</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div id="faq-snippet-grid" class="grid" style="max-width: 800px; margin: 0 auto;"></div>
+        </div>
+    </section>
+
+    <div id="chat-container">
+        <div id="chat-box" class="hidden">
+            <div class="chat-header">Support Bot</div>
+            <div id="chat-content"></div>
+            <input type="text" id="chat-input" placeholder="Ask me something...">
+        </div>
+        <button id="chat-btn">💬</button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
